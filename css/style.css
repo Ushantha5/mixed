@@ -1,0 +1,13 @@
+*{
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+}
+ .active{
+    background-color: blue;
+ }
+
+.active:hover{
+    background-color: cyan;
+
+}
